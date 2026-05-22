@@ -21,7 +21,7 @@ The task itself signals completion via `openclaw system event`. Your agent sleep
 clawhub install claude-code-pro
 
 # Or clone
-git clone https://github.com/voidborne-d/claude-code-pro
+git clone https://github.com/swaylq/claude-code-pro
 ```
 
 ## Requirements
